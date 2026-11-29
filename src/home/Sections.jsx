@@ -305,7 +305,7 @@ export function More() {
 
 /* ------------------------------------------------------------ Final CTA */
 
-export function FinalCta({ onWaitlistOpen }) {
+export function FinalCta() {
   return (
     <section className="bg-[#F6F3FF] px-5 pb-24 sm:px-6 sm:pb-32">
       <Reveal className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#A1A3F4] via-[#7D64C0] to-[#4B1F8F] px-6 py-20 text-center text-white sm:px-12 sm:py-28">
@@ -331,13 +331,6 @@ export function FinalCta({ onWaitlistOpen }) {
               Open Auralys
               <ArrowRight size={18} className="transition group-hover:translate-x-1" />
             </a>
-            <button
-              type="button"
-              onClick={onWaitlistOpen}
-              className="inline-flex items-center justify-center rounded-full border border-white/35 bg-white/10 px-8 py-4 font-semibold backdrop-blur-md transition hover:bg-white/20"
-            >
-              Get early access
-            </button>
           </div>
           <div className="mt-10 flex items-center justify-center gap-6 text-sm font-semibold text-white/80">
             <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white">

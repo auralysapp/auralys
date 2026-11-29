@@ -310,7 +310,6 @@ function FridayDropBanner() {
     <div className="grid grid-cols-1 gap-5 md:grid-cols-[1fr_1.2fr]">
       <FridayDrop />
       <Card className="bg-gradient-to-br from-[#A1A3F4] to-[#7D64C0] text-white">
-        <Balloon className="absolute -bottom-6 -right-4 h-44 w-44 text-white/15" />
         <h3 className="max-w-md text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
           Rated, ranked and shared by real people.
         </h3>

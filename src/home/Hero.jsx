@@ -1,10 +1,10 @@
-import { ArrowRight, Flame, Sparkles, Star } from 'lucide-react';
+import { ArrowRight, Sparkles, Star } from 'lucide-react';
 import { APP_URL } from './links';
 import { Equalizer, PhoneShot } from './ui';
 
 const AVATARS = ['inesnic', 'clarisse', 'helixio', 'nanapct', 'lucas_mlvrt'];
 
-export default function Hero({ onWaitlistOpen }) {
+export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#A1A3F4] via-[#7D64C0] to-[#4B1F8F] text-white">
       {/* Organic light shapes */}
@@ -66,13 +66,6 @@ export default function Hero({ onWaitlistOpen }) {
               Open Auralys
               <ArrowRight size={18} className="transition group-hover:translate-x-1" />
             </a>
-            <button
-              type="button"
-              onClick={onWaitlistOpen}
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 bg-white/10 px-8 py-4 text-base font-semibold text-white backdrop-blur-md transition hover:bg-white/20"
-            >
-              Get early access
-            </button>
           </div>
 
           {/* Social proof */}
@@ -116,28 +109,6 @@ export default function Hero({ onWaitlistOpen }) {
           />
           <div className="absolute left-1/2 top-0 z-10 w-[50%] -translate-x-1/2">
             <PhoneShot src="/home/screen-01.png" alt="The Auralys home feed" eager className="home-drift w-full" />
-          </div>
-
-          {/* Floating chips */}
-          <div className="home-drift absolute -left-2 top-[62%] z-20 hidden items-center gap-3 rounded-2xl border border-white/40 bg-white/85 px-4 py-3 text-[#2A1352] shadow-xl backdrop-blur-xl sm:flex" style={{ animationDelay: '-1s' }}>
-            <div className="flex text-[#7B3FE4]">
-              {[0, 1, 2, 3].map((i) => (
-                <Star key={i} size={15} fill="currentColor" strokeWidth={0} />
-              ))}
-              <Star size={15} strokeWidth={2} />
-            </div>
-            <div className="text-sm font-bold">4.0</div>
-            <span className="rounded-full bg-[#F1EBFF] px-2 py-0.5 text-[11px] font-semibold text-[#7B3FE4]">Chill</span>
-          </div>
-
-          <div className="home-drift absolute -right-2 top-[26%] z-20 hidden items-center gap-3 rounded-2xl border border-white/40 bg-white/85 px-4 py-3 text-[#2A1352] shadow-xl backdrop-blur-xl sm:flex" style={{ animationDelay: '-3s' }}>
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-orange-100 text-orange-500">
-              <Flame size={18} />
-            </div>
-            <div>
-              <div className="text-sm font-bold">2-day streak</div>
-              <div className="text-xs text-[#2A1352]/60">Daily quests</div>
-            </div>
           </div>
 
           <div className="absolute bottom-[4%] left-1/2 z-20 -translate-x-1/2">
