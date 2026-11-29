@@ -21,7 +21,7 @@ const STEPS = [
     icon: Share2,
     title: 'Share',
     text: 'Recommend songs to friends, see what they shared and discover music through people, not cold algorithms.',
-    image: '/home/screen-01.png',
+    image: '/home/screen-02.png',
     alt: 'Auralys home feed with songs shared by friends',
   },
 ];
