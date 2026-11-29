@@ -10,6 +10,7 @@ import PrivacyPolicy from './PrivacyPolicy';
 import TermsOfUse from './TermsOfUse';
 import Reviews from './Reviews';
 import Playground from './Playground';
+import Brand from './Brand';
 
 function App() {
   const [waitlistOpen, setWaitlistOpen] = useState(false);
@@ -18,6 +19,10 @@ function App() {
 
   if (path === '/contribute') {
     return <Contribute />;
+  }
+
+  if (path === '/brand' || path === '/stories') {
+    return <Brand />;
   }
 
   if (path === '/playground') {
