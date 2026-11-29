@@ -106,7 +106,7 @@ const reviews = [
     tone: 'glass',
   },
   {
-    name: 'Ethan Garcia',
+    name: 'Ethan',
     handle: '@ethangrc',
     avatar: 'https://i.pravatar.cc/120?img=33',
     date: '5/5 rated',
