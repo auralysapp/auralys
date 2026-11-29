@@ -1,15 +1,13 @@
 const Footer = () => {
   return (
-    <footer className="border-t border-white/20 pt-12 sm:pt-16 pb-8 relative z-10 bg-white/10 mt-12 sm:mt-20 backdrop-blur-md">
+    <footer className="border-t border-white/20 pt-12 sm:pt-16 pb-8 relative z-10 bg-[#2A1352] text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8 sm:mb-12">
           {/* Logo */}
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-purple-600 to-indigo-500 flex items-center justify-center">
-              <span className="font-bold text-white text-xs">A</span>
-            </div>
+          <a href="/" className="flex items-center gap-2.5">
+            <img src="/auralys-logo.svg" alt="" className="w-7 h-7 object-contain" />
             <span className="text-xl font-bold">Auralys</span>
-          </div>
+          </a>
 
           {/* Links */}
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6 text-sm text-white/80 font-medium">
@@ -28,10 +26,11 @@ const Footer = () => {
               Instagram
             </a>
             
+            <a href="/reviews" className="hover:text-white transition-colors">Reviews</a>
             <a href="/brand" className="hover:text-white transition-colors">Brand &amp; Story Kit</a>
             <a href="mailto:contact@auralys.app" className="hover:text-white transition-colors">Contact</a>
-            <a href="/terms-of-use"className="hover:text-white transition-colors">Terms of Use</a> 
-            <a href="privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="/terms-of-use" className="hover:text-white transition-colors">Terms of Use</a> 
+            <a href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
           </div>
         </div>
 
