@@ -12,6 +12,7 @@ const navLinks = [
   { label: 'Features', href: '/features' },
   { label: 'Contribute', href: '/contribute' },
   { label: 'Playground', href: '/playground' },
+  { label: 'Story Kit', href: '/brand' },
 ];
 
   return (
